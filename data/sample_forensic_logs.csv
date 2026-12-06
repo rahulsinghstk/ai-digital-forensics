@@ -1,0 +1,501 @@
+event_id,timestamp,user,event_type,ip_address,risk_level,details
+EVT-2011,2026-11-01 01:53:20,neha.kapoor,File Access,103.85.24.19,Medium,Accessed restricted credential vault and payroll database dump
+EVT-2006,2026-11-01 03:04:43,svc_backup,Login Success,89.248.165.14,Medium,Service account interactive login from unrecognized external IP
+EVT-1090,2026-11-01 08:13:53,priya.verma,Login Success,10.0.0.12,Low,Interactive workstation login via domain controller
+EVT-1112,2026-11-01 08:16:14,neha.kapoor,File Access,10.0.0.25,Low,Read access to shared department documents
+EVT-1080,2026-11-01 11:30:55,neha.kapoor,Login Success,10.0.0.25,Medium,Interactive workstation login via domain controller
+EVT-1411,2026-11-01 13:09:58,vikram.mehta,Login Success,192.168.1.35,Low,Interactive workstation login via domain controller
+EVT-1295,2026-11-01 13:56:26,ananya.sharma,Logout,10.0.0.41,Low,User initiated session sign-off
+EVT-1240,2026-11-01 14:44:33,vikram.mehta,File Access,10.0.0.25,Low,Read access to shared department documents
+EVT-1082,2026-11-01 15:08:39,rohit.gupta,Network Connection,192.168.1.10,Low,Outbound HTTPS connection to internal portal
+EVT-1319,2026-11-01 15:40:11,neha.kapoor,Network Connection,192.168.1.14,Low,Outbound HTTPS connection to internal portal
+EVT-1436,2026-11-01 16:29:58,rohit.gupta,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1217,2026-11-01 16:59:45,ananya.sharma,Logout,10.0.0.25,Low,User initiated session sign-off
+EVT-1226,2026-11-01 18:01:30,rahul.singh,File Access,192.168.1.10,Medium,Read access to shared department documents
+EVT-1413,2026-11-01 18:43:30,amit.kumar,Login Success,10.0.0.41,Low,Interactive workstation login via domain controller
+EVT-1038,2026-11-01 18:56:14,rahul.singh,Network Connection,192.168.1.10,Low,Outbound HTTPS connection to internal portal
+EVT-2033,2026-11-01 22:00:03,svc_backup,Privilege Escalation,10.0.0.25,Critical,Unauthorized sudo/administrator group modification detected
+EVT-2035,2026-11-01 23:03:32,admin_temp,Archive Created,10.0.0.25,High,Large compressed archive created from finance_records directory
+EVT-2009,2026-11-02 00:33:42,ananya.sharma,Login Failed,185.220.101.45,Critical,Repeated failed SSH/RDP authentication attempts from external host
+EVT-2044,2026-11-02 01:48:52,ananya.sharma,Login Failed,103.85.24.19,Critical,Repeated failed SSH/RDP authentication attempts from external host
+EVT-2003,2026-11-02 04:25:59,neha.kapoor,Network Connection,91.240.118.172,Critical,Unusual outbound data transfer on non-standard port 4444
+EVT-1102,2026-11-02 08:52:50,neha.kapoor,Logout,192.168.1.10,Low,User initiated session sign-off
+EVT-1271,2026-11-02 08:56:31,priya.verma,File Access,192.168.1.35,Low,Read access to shared department documents
+EVT-1387,2026-11-02 09:51:28,rohit.gupta,Login Success,192.168.1.48,Low,Interactive workstation login via domain controller
+EVT-1378,2026-11-02 10:06:45,amit.kumar,Login Success,192.168.1.48,Low,Interactive workstation login via domain controller
+EVT-1288,2026-11-02 10:33:02,vikram.mehta,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1187,2026-11-02 10:36:56,vikram.mehta,Network Connection,192.168.1.10,Low,Outbound HTTPS connection to internal portal
+EVT-1178,2026-11-02 11:01:57,neha.kapoor,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1434,2026-11-02 12:28:15,vikram.mehta,Login Success,192.168.1.48,Low,Interactive workstation login via domain controller
+EVT-1135,2026-11-02 12:29:54,ananya.sharma,Login Success,192.168.1.35,Low,Interactive workstation login via domain controller
+EVT-1180,2026-11-02 13:27:15,rahul.singh,Logout,192.168.1.10,Medium,User initiated session sign-off
+EVT-1141,2026-11-02 14:15:47,rohit.gupta,Logout,10.0.0.25,Low,User initiated session sign-off
+EVT-1350,2026-11-02 15:18:12,rahul.singh,Network Connection,10.0.0.41,Low,Outbound HTTPS connection to internal portal
+EVT-1237,2026-11-02 17:03:23,rohit.gupta,Login Success,10.0.0.41,Low,Interactive workstation login via domain controller
+EVT-1233,2026-11-02 17:16:49,priya.verma,Network Connection,192.168.1.48,Low,Outbound HTTPS connection to internal portal
+EVT-1081,2026-11-02 17:41:17,neha.kapoor,Login Success,10.0.0.25,Medium,Interactive workstation login via domain controller
+EVT-2025,2026-11-03 00:24:44,admin_temp,File Access,185.220.101.45,Medium,Accessed restricted credential vault and payroll database dump
+EVT-1232,2026-11-03 08:20:39,neha.kapoor,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1136,2026-11-03 08:21:12,priya.verma,Logout,192.168.1.10,Low,User initiated session sign-off
+EVT-1153,2026-11-03 08:55:11,neha.kapoor,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-1356,2026-11-03 09:25:47,neha.kapoor,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-1332,2026-11-03 09:47:38,priya.verma,Login Success,10.0.0.25,Medium,Interactive workstation login via domain controller
+EVT-1185,2026-11-03 10:27:09,rahul.singh,File Access,10.0.0.25,Low,Read access to shared department documents
+EVT-1095,2026-11-03 11:36:25,neha.kapoor,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1157,2026-11-03 11:44:48,ananya.sharma,Network Connection,192.168.1.22,Low,Outbound HTTPS connection to internal portal
+EVT-1259,2026-11-03 12:31:05,vikram.mehta,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1079,2026-11-03 12:43:49,priya.verma,Logout,192.168.1.22,Low,User initiated session sign-off
+EVT-1193,2026-11-03 13:50:57,ananya.sharma,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1089,2026-11-03 15:31:58,neha.kapoor,Login Success,192.168.1.48,Low,Interactive workstation login via domain controller
+EVT-1000,2026-11-03 16:39:26,priya.verma,File Access,10.0.0.25,Low,Read access to shared department documents
+EVT-1000,2026-11-03 16:39:26,priya.verma,File Access,10.0.0.25,Low,Read access to shared department documents
+EVT-1172,2026-11-03 16:39:43,priya.verma,File Access,10.0.0.25,Low,Read access to shared department documents
+EVT-1043,2026-11-03 16:49:07,priya.verma,Login Failed,192.168.1.10,Low,Single mistyped password attempt
+EVT-1407,2026-11-03 16:50:56,vikram.mehta,File Access,192.168.1.10,Low,Read access to shared department documents
+EVT-1328,2026-11-03 16:58:05,vikram.mehta,Login Success,192.168.1.35,Low,Interactive workstation login via domain controller
+EVT-1191,2026-11-03 17:00:46,vikram.mehta,Logout,192.168.1.48,Low,User initiated session sign-off
+EVT-1058,2026-11-03 17:06:03,vikram.mehta,Login Success,10.0.0.41,Low,Interactive workstation login via domain controller
+EVT-1088,2026-11-03 17:26:09,neha.kapoor,Login Success,10.0.0.12,Low,Interactive workstation login via domain controller
+EVT-1410,2026-11-03 18:11:00,rahul.singh,Network Connection,192.168.1.35,Low,Outbound HTTPS connection to internal portal
+EVT-1341,2026-11-03 18:13:05,rohit.gupta,Network Connection,192.168.1.35,Low,Outbound HTTPS connection to internal portal
+EVT-1429,2026-11-03 18:29:05,amit.kumar,Network Connection,10.0.0.41,Low,Outbound HTTPS connection to internal portal
+EVT-1423,2026-11-03 18:36:15,ananya.sharma,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-2027,2026-11-04 01:07:34,svc_backup,Login Success,91.240.118.172,Medium,Service account interactive login from unrecognized external IP
+EVT-2040,2026-11-04 04:55:41,admin_temp,Privilege Escalation,10.0.0.25,Critical,Unauthorized sudo/administrator group modification detected
+EVT-1365,2026-11-04 08:24:30,rohit.gupta,Login Failed,192.168.1.35,Low,Single mistyped password attempt
+EVT-1291,2026-11-04 08:28:13,vikram.mehta,Login Failed,192.168.1.35,Low,Single mistyped password attempt
+EVT-1382,2026-11-04 08:32:10,rohit.gupta,File Access,10.0.0.41,Low,Read access to shared department documents
+EVT-1402,2026-11-04 08:32:17,priya.verma,Logout,192.168.1.14,Low,User initiated session sign-off
+EVT-1017,2026-11-04 08:46:43,rohit.gupta,Login Success,192.168.1.35,Low,Interactive workstation login via domain controller
+EVT-1379,2026-11-04 09:15:39,amit.kumar,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-1268,2026-11-04 09:23:48,priya.verma,File Access,192.168.1.35,Medium,Read access to shared department documents
+EVT-1132,2026-11-04 11:32:53,amit.kumar,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1446,2026-11-04 11:35:39,priya.verma,Login Failed,192.168.1.10,Medium,Single mistyped password attempt
+EVT-1359,2026-11-04 11:59:34,ananya.sharma,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1243,2026-11-04 13:09:18,priya.verma,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1022,2026-11-04 13:42:12,neha.kapoor,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1422,2026-11-04 13:49:31,neha.kapoor,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1441,2026-11-04 14:20:43,priya.verma,Login Success,192.168.1.35,Low,Interactive workstation login via domain controller
+EVT-1349,2026-11-04 14:22:44,amit.kumar,Logout,192.168.1.48,Low,User initiated session sign-off
+EVT-1050,2026-11-04 15:57:52,ananya.sharma,Login Success,192.168.1.35,Low,Interactive workstation login via domain controller
+EVT-1316,2026-11-04 17:09:18,rahul.singh,Logout,192.168.1.35,Low,User initiated session sign-off
+EVT-1148,2026-11-05 08:17:06,vikram.mehta,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1406,2026-11-05 08:37:30,neha.kapoor,Logout,192.168.1.22,Low,User initiated session sign-off
+EVT-1367,2026-11-05 09:35:00,rohit.gupta,Network Connection,192.168.1.35,Low,Outbound HTTPS connection to internal portal
+EVT-1370,2026-11-05 10:14:54,amit.kumar,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1194,2026-11-05 10:52:01,vikram.mehta,Login Failed,192.168.1.10,Low,Single mistyped password attempt
+EVT-1276,2026-11-05 12:21:02,ananya.sharma,Archive Created,192.168.1.48,Medium,Routine project folder compressed to ZIP
+EVT-1327,2026-11-05 12:39:24,ananya.sharma,Login Success,10.0.0.41,Low,Interactive workstation login via domain controller
+EVT-1096,2026-11-05 12:50:13,amit.kumar,Logout,192.168.1.48,Low,User initiated session sign-off
+EVT-1024,2026-11-05 14:05:38,rohit.gupta,Logout,192.168.1.10,Low,User initiated session sign-off
+EVT-1289,2026-11-05 14:21:54,ananya.sharma,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1421,2026-11-05 15:24:42,rohit.gupta,Logout,10.0.0.41,Low,User initiated session sign-off
+EVT-1004,2026-11-05 16:42:21,rahul.singh,Network Connection,10.0.0.41,Medium,Outbound HTTPS connection to internal portal
+EVT-1004,2026-11-05 16:42:21,rahul.singh,Network Connection,10.0.0.41,Medium,Outbound HTTPS connection to internal portal
+EVT-1335,2026-11-05 18:06:43,amit.kumar,Network Connection,192.168.1.35,Low,Outbound HTTPS connection to internal portal
+EVT-1072,2026-11-05 18:50:07,neha.kapoor,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-1165,2026-11-06 08:03:35,ananya.sharma,Network Connection,192.168.1.14,Low,Outbound HTTPS connection to internal portal
+EVT-1274,2026-11-06 09:30:56,ananya.sharma,Network Connection,192.168.1.35,Medium,Outbound HTTPS connection to internal portal
+EVT-1041,2026-11-06 10:16:07,rahul.singh,Login Success,10.0.0.12,Low,Interactive workstation login via domain controller
+EVT-1449,2026-11-06 10:41:15,vikram.mehta,Logout,10.0.0.12,Low,User initiated session sign-off
+EVT-1433,2026-11-06 10:51:53,amit.kumar,Logout,192.168.1.35,Low,User initiated session sign-off
+EVT-1189,2026-11-06 10:52:42,rahul.singh,Network Connection,10.0.0.25,Low,Outbound HTTPS connection to internal portal
+EVT-1205,2026-11-06 11:21:56,neha.kapoor,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1285,2026-11-06 12:06:05,neha.kapoor,Network Connection,192.168.1.10,Low,Outbound HTTPS connection to internal portal
+EVT-1238,2026-11-06 12:55:23,ananya.sharma,USB Connected,10.0.0.41,Medium,Authorized encrypted flash drive mounted
+EVT-1025,2026-11-06 13:11:19,rohit.gupta,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1376,2026-11-06 13:34:38,vikram.mehta,File Access,192.168.1.35,Low,Read access to shared department documents
+EVT-1076,2026-11-06 14:56:56,vikram.mehta,Logout,10.0.0.25,Low,User initiated session sign-off
+EVT-1293,2026-11-06 15:09:26,neha.kapoor,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1207,2026-11-06 15:24:20,rohit.gupta,Logout,192.168.1.35,Low,User initiated session sign-off
+EVT-1439,2026-11-06 16:00:04,priya.verma,Login Success,192.168.1.48,Low,Interactive workstation login via domain controller
+EVT-1066,2026-11-06 16:02:12,rohit.gupta,Network Connection,10.0.0.12,Low,Outbound HTTPS connection to internal portal
+EVT-1251,2026-11-06 17:57:45,rahul.singh,File Access,10.0.0.25,Medium,Read access to shared department documents
+EVT-1286,2026-11-06 18:50:36,rahul.singh,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-1426,2026-11-07 10:17:45,rohit.gupta,Login Failed,10.0.0.41,Low,Single mistyped password attempt
+EVT-1318,2026-11-07 10:44:03,rohit.gupta,Logout,10.0.0.41,Low,User initiated session sign-off
+EVT-1324,2026-11-07 10:53:31,neha.kapoor,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1374,2026-11-07 11:56:26,ananya.sharma,Archive Created,10.0.0.41,Medium,Routine project folder compressed to ZIP
+EVT-1381,2026-11-07 12:40:26,vikram.mehta,Network Connection,192.168.1.10,Medium,Outbound HTTPS connection to internal portal
+EVT-1224,2026-11-07 15:27:06,rohit.gupta,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1347,2026-11-07 16:44:53,vikram.mehta,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1391,2026-11-07 18:11:33,neha.kapoor,Network Connection,192.168.1.10,Low,Outbound HTTPS connection to internal portal
+EVT-1275,2026-11-08 08:34:39,amit.kumar,File Access,10.0.0.25,Low,Read access to shared department documents
+EVT-1162,2026-11-08 08:55:00,priya.verma,File Access,10.0.0.41,Low,Read access to shared department documents
+EVT-1170,2026-11-08 09:40:11,amit.kumar,Login Failed,10.0.0.25,Low,Single mistyped password attempt
+EVT-1083,2026-11-08 10:27:08,neha.kapoor,Login Success,10.0.0.25,Medium,Interactive workstation login via domain controller
+EVT-1306,2026-11-08 11:22:07,rohit.gupta,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1125,2026-11-08 12:04:47,rohit.gupta,File Access,192.168.1.10,Low,Read access to shared department documents
+EVT-1264,2026-11-08 13:12:27,priya.verma,Network Connection,192.168.1.10,Low,Outbound HTTPS connection to internal portal
+EVT-1339,2026-11-08 13:47:11,vikram.mehta,USB Connected,10.0.0.25,Medium,Authorized encrypted flash drive mounted
+EVT-1181,2026-11-08 15:40:29,amit.kumar,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-1021,2026-11-08 15:47:26,neha.kapoor,Login Success,192.168.1.22,Medium,Interactive workstation login via domain controller
+EVT-1242,2026-11-08 16:06:49,vikram.mehta,Logout,192.168.1.48,Low,User initiated session sign-off
+EVT-1343,2026-11-08 16:12:20,ananya.sharma,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1129,2026-11-08 17:26:00,amit.kumar,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1126,2026-11-08 18:26:49,ananya.sharma,Logout,192.168.1.10,Low,User initiated session sign-off
+EVT-2041,2026-11-08 22:25:03,svc_backup,Login Success,45.155.205.233,Medium,Service account interactive login from unrecognized external IP
+EVT-2023,2026-11-09 01:10:06,amit.kumar,Login Failed,89.248.165.14,Critical,Repeated failed SSH/RDP authentication attempts from external host
+EVT-2026,2026-11-09 01:23:59,vikram.mehta,Privilege Escalation,192.168.1.14,Critical,Unauthorized sudo/administrator group modification detected
+EVT-2014,2026-11-09 01:58:09,neha.kapoor,Archive Created,192.168.1.48,High,Large compressed archive created from finance_records directory
+EVT-1145,2026-11-09 08:03:14,rohit.gupta,Logout,192.168.1.10,Low,User initiated session sign-off
+EVT-1027,2026-11-09 08:09:57,vikram.mehta,Network Connection,192.168.1.35,Low,Outbound HTTPS connection to internal portal
+EVT-1231,2026-11-09 08:30:03,ananya.sharma,Logout,192.168.1.10,Low,User initiated session sign-off
+EVT-1230,2026-11-09 09:34:52,amit.kumar,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-1156,2026-11-09 10:14:55,priya.verma,File Access,192.168.1.35,Medium,Read access to shared department documents
+EVT-1158,2026-11-09 10:30:24,rohit.gupta,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-1097,2026-11-09 12:28:28,ananya.sharma,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1149,2026-11-09 13:01:19,vikram.mehta,Network Connection,192.168.1.35,Medium,Outbound HTTPS connection to internal portal
+EVT-1028,2026-11-09 13:40:29,priya.verma,File Access,10.0.0.41,Low,Read access to shared department documents
+EVT-1430,2026-11-09 15:08:02,rohit.gupta,Network Connection,10.0.0.25,Low,Outbound HTTPS connection to internal portal
+EVT-1084,2026-11-09 15:54:02,rahul.singh,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-1211,2026-11-09 15:54:54,neha.kapoor,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1101,2026-11-09 16:14:18,priya.verma,Logout,10.0.0.25,Low,User initiated session sign-off
+EVT-1011,2026-11-09 16:33:27,priya.verma,Login Success,192.168.1.48,Low,Interactive workstation login via domain controller
+EVT-1048,2026-11-09 17:15:47,priya.verma,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1155,2026-11-09 17:31:37,priya.verma,Network Connection,192.168.1.14,Medium,Outbound HTTPS connection to internal portal
+EVT-1204,2026-11-09 17:44:44,ananya.sharma,File Access,10.0.0.41,Low,Read access to shared department documents
+EVT-1287,2026-11-09 18:49:13,vikram.mehta,Login Failed,192.168.1.48,Medium,Single mistyped password attempt
+EVT-1254,2026-11-09 18:57:22,neha.kapoor,File Access,192.168.1.35,Low,Read access to shared department documents
+EVT-2037,2026-11-09 22:53:29,rahul.singh,Login Failed,91.240.118.172,Critical,Repeated failed SSH/RDP authentication attempts from external host
+EVT-2012,2026-11-10 01:41:05,priya.verma,Privilege Escalation,10.0.0.41,Critical,Unauthorized sudo/administrator group modification detected
+EVT-1032,2026-11-10 09:36:54,amit.kumar,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1227,2026-11-10 11:17:27,ananya.sharma,Login Success,192.168.1.35,Low,Interactive workstation login via domain controller
+EVT-1444,2026-11-10 11:40:27,neha.kapoor,Login Success,192.168.1.35,Medium,Interactive workstation login via domain controller
+EVT-1215,2026-11-10 11:51:32,rohit.gupta,File Access,192.168.1.35,Low,Read access to shared department documents
+EVT-1405,2026-11-10 12:45:48,rahul.singh,File Access,192.168.1.35,Low,Read access to shared department documents
+EVT-1415,2026-11-10 13:54:58,ananya.sharma,Logout,192.168.1.14,Low,User initiated session sign-off
+EVT-1139,2026-11-10 13:59:44,ananya.sharma,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1202,2026-11-10 15:39:35,rahul.singh,USB Connected,192.168.1.35,Low,Authorized encrypted flash drive mounted
+EVT-1404,2026-11-10 15:45:06,vikram.mehta,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-1292,2026-11-10 16:07:32,vikram.mehta,Logout,192.168.1.14,Low,User initiated session sign-off
+EVT-1182,2026-11-10 16:18:52,neha.kapoor,Archive Created,10.0.0.41,Medium,Routine project folder compressed to ZIP
+EVT-1160,2026-11-10 16:49:19,rahul.singh,File Access,10.0.0.41,Low,Read access to shared department documents
+EVT-1400,2026-11-10 17:02:26,neha.kapoor,File Access,10.0.0.41,Low,Read access to shared department documents
+EVT-1278,2026-11-10 18:45:50,amit.kumar,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-2018,2026-11-10 22:12:28,ananya.sharma,File Access,91.240.118.172,Medium,Accessed restricted credential vault and payroll database dump
+EVT-2042,2026-11-11 03:15:27,priya.verma,Archive Created,192.168.1.22,High,Large compressed archive created from finance_records directory
+EVT-1244,2026-11-11 08:00:12,rohit.gupta,File Access,10.0.0.41,Low,Read access to shared department documents
+EVT-1220,2026-11-11 08:02:20,priya.verma,Network Connection,10.0.0.25,Low,Outbound HTTPS connection to internal portal
+EVT-1310,2026-11-11 09:00:26,rohit.gupta,Logout,192.168.1.22,Low,User initiated session sign-off
+EVT-1052,2026-11-11 09:11:49,vikram.mehta,Login Success,192.168.1.22,Medium,Interactive workstation login via domain controller
+EVT-1302,2026-11-11 09:23:11,vikram.mehta,File Access,10.0.0.12,Medium,Read access to shared department documents
+EVT-1246,2026-11-11 10:28:35,priya.verma,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1151,2026-11-11 10:44:19,ananya.sharma,Login Success,10.0.0.41,Low,Interactive workstation login via domain controller
+EVT-1249,2026-11-11 10:55:36,vikram.mehta,Network Connection,192.168.1.14,Medium,Outbound HTTPS connection to internal portal
+EVT-1424,2026-11-11 11:49:01,vikram.mehta,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-1219,2026-11-11 12:17:13,rohit.gupta,Network Connection,10.0.0.25,Low,Outbound HTTPS connection to internal portal
+EVT-1177,2026-11-11 12:21:23,neha.kapoor,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1309,2026-11-11 12:43:14,amit.kumar,Logout,10.0.0.25,Low,User initiated session sign-off
+EVT-1313,2026-11-11 13:45:04,rohit.gupta,Logout,192.168.1.10,Low,User initiated session sign-off
+EVT-1171,2026-11-11 13:52:44,rohit.gupta,Logout,10.0.0.41,Low,User initiated session sign-off
+EVT-1099,2026-11-11 14:11:25,priya.verma,Logout,10.0.0.12,Low,User initiated session sign-off
+EVT-1037,2026-11-11 15:24:22,amit.kumar,File Access,192.168.1.10,Low,Read access to shared department documents
+EVT-1325,2026-11-11 16:09:22,ananya.sharma,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1030,2026-11-11 17:00:53,priya.verma,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1020,2026-11-11 17:29:41,priya.verma,USB Connected,192.168.1.22,Medium,Authorized encrypted flash drive mounted
+EVT-1401,2026-11-11 17:41:29,ananya.sharma,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1183,2026-11-11 18:35:04,vikram.mehta,Logout,192.168.1.14,Low,User initiated session sign-off
+EVT-1371,2026-11-11 18:48:13,neha.kapoor,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-2022,2026-11-12 00:10:45,vikram.mehta,USB Connected,192.168.1.14,High,Unregistered external USB mass storage device connected
+EVT-2001,2026-11-12 02:35:15,svc_backup,USB Connected,192.168.1.22,High,Unregistered external USB mass storage device connected
+EVT-1353,2026-11-12 08:03:59,rahul.singh,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-1440,2026-11-12 09:23:56,ananya.sharma,Login Success,10.0.0.41,Low,Interactive workstation login via domain controller
+EVT-1127,2026-11-12 09:55:40,neha.kapoor,Network Connection,10.0.0.12,Medium,Outbound HTTPS connection to internal portal
+EVT-1188,2026-11-12 10:10:50,rohit.gupta,Logout,192.168.1.14,Low,User initiated session sign-off
+EVT-1417,2026-11-12 10:30:21,vikram.mehta,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1395,2026-11-12 10:43:27,rohit.gupta,File Access,10.0.0.41,Low,Read access to shared department documents
+EVT-1229,2026-11-12 11:14:44,neha.kapoor,Logout,10.0.0.25,Medium,User initiated session sign-off
+EVT-1304,2026-11-12 11:19:31,ananya.sharma,Network Connection,10.0.0.41,Low,Outbound HTTPS connection to internal portal
+EVT-1176,2026-11-12 12:00:36,rohit.gupta,Logout,10.0.0.41,Low,User initiated session sign-off
+EVT-1301,2026-11-12 13:02:44,priya.verma,Login Success,192.168.1.35,Low,Interactive workstation login via domain controller
+EVT-1258,2026-11-12 13:17:39,vikram.mehta,Logout,192.168.1.48,Low,User initiated session sign-off
+EVT-1115,2026-11-12 13:25:54,vikram.mehta,Network Connection,192.168.1.48,Low,Outbound HTTPS connection to internal portal
+EVT-1192,2026-11-12 13:49:26,vikram.mehta,Login Success,192.168.1.14,Medium,Interactive workstation login via domain controller
+EVT-1184,2026-11-13 09:48:50,neha.kapoor,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1119,2026-11-13 11:10:42,priya.verma,Archive Created,10.0.0.12,Medium,Routine project folder compressed to ZIP
+EVT-1377,2026-11-13 11:31:07,priya.verma,Network Connection,192.168.1.14,Low,Outbound HTTPS connection to internal portal
+EVT-1419,2026-11-13 11:44:02,priya.verma,Login Success,192.168.1.35,Low,Interactive workstation login via domain controller
+EVT-1234,2026-11-13 12:32:44,rohit.gupta,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1416,2026-11-13 12:33:12,neha.kapoor,Login Success,10.0.0.12,Low,Interactive workstation login via domain controller
+EVT-1425,2026-11-13 12:58:20,vikram.mehta,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-1329,2026-11-13 13:14:17,ananya.sharma,Login Failed,10.0.0.25,Medium,Single mistyped password attempt
+EVT-1307,2026-11-13 13:14:46,rohit.gupta,Network Connection,10.0.0.12,Low,Outbound HTTPS connection to internal portal
+EVT-1369,2026-11-13 14:11:19,vikram.mehta,Logout,10.0.0.12,Low,User initiated session sign-off
+EVT-1113,2026-11-13 15:47:45,rohit.gupta,Logout,192.168.1.10,Low,User initiated session sign-off
+EVT-1174,2026-11-13 16:27:01,ananya.sharma,Logout,10.0.0.41,Low,User initiated session sign-off
+EVT-1447,2026-11-13 17:29:08,neha.kapoor,Logout,192.168.1.22,Low,User initiated session sign-off
+EVT-1346,2026-11-13 18:52:03,vikram.mehta,Login Success,10.0.0.12,Low,Interactive workstation login via domain controller
+EVT-1252,2026-11-14 08:12:24,rahul.singh,Login Failed,192.168.1.22,Low,Single mistyped password attempt
+EVT-1398,2026-11-14 08:40:40,amit.kumar,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-1003,2026-11-14 10:05:33,amit.kumar,Network Connection,192.168.1.10,Low,Outbound HTTPS connection to internal portal
+EVT-1003,2026-11-14 10:05:33,amit.kumar,Network Connection,192.168.1.10,Low,Outbound HTTPS connection to internal portal
+EVT-1087,2026-11-14 10:06:07,rohit.gupta,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1239,2026-11-14 10:37:13,priya.verma,Logout,10.0.0.12,Low,User initiated session sign-off
+EVT-1062,2026-11-14 13:09:25,rohit.gupta,Logout,192.168.1.14,Low,User initiated session sign-off
+EVT-1326,2026-11-14 13:44:51,priya.verma,File Access,10.0.0.12,Medium,Read access to shared department documents
+EVT-1355,2026-11-14 13:56:42,vikram.mehta,Logout,192.168.1.35,Low,User initiated session sign-off
+EVT-1363,2026-11-14 14:02:45,amit.kumar,Logout,192.168.1.35,Low,User initiated session sign-off
+EVT-1360,2026-11-14 14:09:37,amit.kumar,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1299,2026-11-14 15:11:51,neha.kapoor,Logout,10.0.0.12,Low,User initiated session sign-off
+EVT-1133,2026-11-14 15:25:48,priya.verma,Logout,10.0.0.41,Low,User initiated session sign-off
+EVT-1012,2026-11-14 15:39:28,neha.kapoor,Network Connection,192.168.1.48,Low,Outbound HTTPS connection to internal portal
+EVT-1284,2026-11-14 15:45:28,priya.verma,Logout,192.168.1.35,Low,User initiated session sign-off
+EVT-1266,2026-11-14 16:08:29,ananya.sharma,USB Connected,192.168.1.48,Medium,Authorized encrypted flash drive mounted
+EVT-1009,2026-11-14 16:50:23,amit.kumar,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1023,2026-11-14 17:01:45,priya.verma,Logout,10.0.0.12,Low,User initiated session sign-off
+EVT-1308,2026-11-14 17:16:14,vikram.mehta,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-2024,2026-11-15 04:55:50,rahul.singh,Network Connection,89.248.165.14,Critical,Unusual outbound data transfer on non-standard port 4444
+EVT-1345,2026-11-15 08:27:20,neha.kapoor,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1103,2026-11-15 09:43:18,rahul.singh,Login Success,10.0.0.12,Low,Interactive workstation login via domain controller
+EVT-1154,2026-11-15 10:05:34,ananya.sharma,Network Connection,192.168.1.48,Low,Outbound HTTPS connection to internal portal
+EVT-1143,2026-11-15 10:10:33,vikram.mehta,File Access,192.168.1.10,Medium,Read access to shared department documents
+EVT-1448,2026-11-15 11:50:03,priya.verma,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-1201,2026-11-15 12:09:55,rohit.gupta,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1314,2026-11-15 12:27:34,neha.kapoor,Network Connection,192.168.1.48,Low,Outbound HTTPS connection to internal portal
+EVT-1110,2026-11-15 13:55:09,vikram.mehta,Login Failed,192.168.1.14,Low,Single mistyped password attempt
+EVT-1065,2026-11-15 15:12:48,priya.verma,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1428,2026-11-15 17:10:26,rahul.singh,Network Connection,10.0.0.25,Low,Outbound HTTPS connection to internal portal
+EVT-1397,2026-11-15 18:07:15,rahul.singh,Archive Created,10.0.0.12,Low,Routine project folder compressed to ZIP
+EVT-2028,2026-11-15 22:34:09,priya.verma,Archive Created,192.168.1.22,High,Large compressed archive created from finance_records directory
+EVT-2002,2026-11-16 00:54:54,amit.kumar,Login Failed,45.155.205.233,Critical,Repeated failed SSH/RDP authentication attempts from external host
+EVT-1035,2026-11-16 08:17:26,amit.kumar,Network Connection,10.0.0.41,Low,Outbound HTTPS connection to internal portal
+EVT-1241,2026-11-16 08:55:36,vikram.mehta,Logout,192.168.1.35,Low,User initiated session sign-off
+EVT-1150,2026-11-16 10:13:19,rohit.gupta,Logout,192.168.1.14,Low,User initiated session sign-off
+EVT-1281,2026-11-16 11:11:57,ananya.sharma,Network Connection,192.168.1.10,Low,Outbound HTTPS connection to internal portal
+EVT-1131,2026-11-16 11:46:51,amit.kumar,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1002,2026-11-16 12:10:55,neha.kapoor,Network Connection,10.0.0.12,Low,Outbound HTTPS connection to internal portal
+EVT-1002,2026-11-16 12:10:55,neha.kapoor,Network Connection,10.0.0.12,Low,Outbound HTTPS connection to internal portal
+EVT-1199,2026-11-16 12:17:38,neha.kapoor,Archive Created,192.168.1.10,Low,Routine project folder compressed to ZIP
+EVT-1105,2026-11-16 12:30:57,rahul.singh,Network Connection,10.0.0.41,Low,Outbound HTTPS connection to internal portal
+EVT-1109,2026-11-16 12:50:23,vikram.mehta,File Access,192.168.1.10,Low,Read access to shared department documents
+EVT-1331,2026-11-16 12:55:13,vikram.mehta,Logout,10.0.0.25,Low,User initiated session sign-off
+EVT-1070,2026-11-16 14:10:10,rahul.singh,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1225,2026-11-16 14:14:30,vikram.mehta,File Access,10.0.0.12,Medium,Read access to shared department documents
+EVT-1342,2026-11-16 16:36:22,rohit.gupta,Network Connection,10.0.0.41,Low,Outbound HTTPS connection to internal portal
+EVT-1290,2026-11-16 16:51:37,rohit.gupta,Login Failed,10.0.0.25,Low,Single mistyped password attempt
+EVT-1124,2026-11-16 16:57:29,amit.kumar,Logout,10.0.0.41,Medium,User initiated session sign-off
+EVT-1431,2026-11-16 17:20:05,neha.kapoor,Logout,192.168.1.22,Low,User initiated session sign-off
+EVT-1390,2026-11-16 18:30:00,amit.kumar,USB Connected,10.0.0.25,Medium,Authorized encrypted flash drive mounted
+EVT-1001,2026-11-16 18:44:45,neha.kapoor,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1001,2026-11-16 18:44:45,neha.kapoor,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-2005,2026-11-17 00:07:42,admin_temp,Privilege Escalation,10.0.0.25,Critical,Unauthorized sudo/administrator group modification detected
+EVT-2020,2026-11-17 03:17:35,svc_backup,Login Success,103.85.24.19,Medium,Service account interactive login from unrecognized external IP
+EVT-2031,2026-11-17 03:39:04,vikram.mehta,Network Connection,185.220.101.45,Critical,Unusual outbound data transfer on non-standard port 4444
+EVT-1056,2026-11-17 08:29:10,amit.kumar,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1203,2026-11-17 09:05:40,amit.kumar,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1134,2026-11-17 09:07:34,ananya.sharma,File Access,10.0.0.41,Low,Read access to shared department documents
+EVT-1437,2026-11-17 09:13:49,vikram.mehta,Logout,192.168.1.48,Medium,User initiated session sign-off
+EVT-1334,2026-11-17 11:05:37,priya.verma,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1394,2026-11-17 11:55:58,rahul.singh,Logout,10.0.0.12,Low,User initiated session sign-off
+EVT-1033,2026-11-17 12:18:49,priya.verma,Logout,10.0.0.25,Medium,User initiated session sign-off
+EVT-1403,2026-11-17 13:16:16,vikram.mehta,File Access,192.168.1.10,Low,Read access to shared department documents
+EVT-1190,2026-11-17 13:43:14,vikram.mehta,Login Success,192.168.1.14,Medium,Interactive workstation login via domain controller
+EVT-1366,2026-11-17 13:58:57,priya.verma,Login Success,192.168.1.35,Low,Interactive workstation login via domain controller
+EVT-1013,2026-11-17 14:05:33,neha.kapoor,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-1386,2026-11-17 15:14:36,rohit.gupta,Network Connection,10.0.0.25,Low,Outbound HTTPS connection to internal portal
+EVT-1093,2026-11-17 15:15:38,priya.verma,Login Success,10.0.0.41,Low,Interactive workstation login via domain controller
+EVT-1361,2026-11-17 15:36:04,neha.kapoor,Logout,192.168.1.35,Low,User initiated session sign-off
+EVT-1311,2026-11-17 16:03:55,vikram.mehta,File Access,192.168.1.35,Low,Read access to shared department documents
+EVT-1235,2026-11-17 16:42:27,vikram.mehta,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-1282,2026-11-17 17:07:58,rohit.gupta,Login Failed,10.0.0.25,Low,Single mistyped password attempt
+EVT-1053,2026-11-18 09:09:17,rohit.gupta,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1256,2026-11-18 11:40:24,priya.verma,File Access,192.168.1.35,Medium,Read access to shared department documents
+EVT-1116,2026-11-18 13:50:31,priya.verma,Logout,192.168.1.10,Medium,User initiated session sign-off
+EVT-1098,2026-11-18 15:32:38,rohit.gupta,Logout,10.0.0.12,Low,User initiated session sign-off
+EVT-1375,2026-11-18 16:57:16,rahul.singh,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1163,2026-11-18 17:05:52,vikram.mehta,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1179,2026-11-18 17:20:16,priya.verma,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1389,2026-11-18 18:26:12,rohit.gupta,Login Success,10.0.0.41,Medium,Interactive workstation login via domain controller
+EVT-2015,2026-11-19 01:18:36,admin_temp,USB Connected,192.168.1.22,High,Unregistered external USB mass storage device connected
+EVT-1297,2026-11-19 08:35:58,rahul.singh,Network Connection,192.168.1.35,Low,Outbound HTTPS connection to internal portal
+EVT-1223,2026-11-19 08:56:08,rohit.gupta,Logout,10.0.0.25,Medium,User initiated session sign-off
+EVT-1111,2026-11-19 10:11:17,ananya.sharma,File Access,192.168.1.35,Low,Read access to shared department documents
+EVT-1166,2026-11-19 14:11:33,priya.verma,File Access,192.168.1.35,Low,Read access to shared department documents
+EVT-1117,2026-11-19 14:23:10,rahul.singh,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-1435,2026-11-19 14:33:24,priya.verma,Login Success,10.0.0.25,Medium,Interactive workstation login via domain controller
+EVT-1272,2026-11-19 15:06:22,neha.kapoor,Login Success,192.168.1.48,Low,Interactive workstation login via domain controller
+EVT-1121,2026-11-19 16:27:52,rahul.singh,File Access,192.168.1.10,Low,Read access to shared department documents
+EVT-1060,2026-11-19 16:44:08,neha.kapoor,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1333,2026-11-19 17:14:50,rahul.singh,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1317,2026-11-19 18:25:20,amit.kumar,Logout,192.168.1.48,Low,User initiated session sign-off
+EVT-1312,2026-11-19 18:28:36,priya.verma,Login Failed,10.0.0.41,Medium,Single mistyped password attempt
+EVT-1118,2026-11-19 18:41:26,vikram.mehta,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1277,2026-11-20 08:12:42,priya.verma,Login Failed,192.168.1.22,Low,Single mistyped password attempt
+EVT-1330,2026-11-20 10:36:16,rahul.singh,Login Success,192.168.1.22,Medium,Interactive workstation login via domain controller
+EVT-1418,2026-11-20 11:06:51,rahul.singh,Login Success,192.168.1.48,Medium,Interactive workstation login via domain controller
+EVT-1255,2026-11-20 11:13:11,amit.kumar,Network Connection,192.168.1.10,Low,Outbound HTTPS connection to internal portal
+EVT-1034,2026-11-20 11:37:30,amit.kumar,Login Failed,192.168.1.22,Low,Single mistyped password attempt
+EVT-1432,2026-11-20 12:27:15,amit.kumar,Logout,192.168.1.35,Low,User initiated session sign-off
+EVT-1198,2026-11-20 14:03:45,rohit.gupta,Login Success,10.0.0.25,Medium,Interactive workstation login via domain controller
+EVT-1372,2026-11-20 14:45:59,rahul.singh,File Access,10.0.0.41,Low,Read access to shared department documents
+EVT-1122,2026-11-20 14:57:39,vikram.mehta,Archive Created,10.0.0.41,Low,Routine project folder compressed to ZIP
+EVT-1031,2026-11-20 15:07:16,ananya.sharma,File Access,10.0.0.12,Low,Read access to shared department documents
+EVT-1236,2026-11-20 16:57:07,neha.kapoor,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-1248,2026-11-20 17:10:19,vikram.mehta,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-1077,2026-11-20 18:00:43,neha.kapoor,Login Success,10.0.0.41,Low,Interactive workstation login via domain controller
+EVT-2016,2026-11-21 00:04:43,rohit.gupta,Login Failed,185.220.101.45,Critical,Repeated failed SSH/RDP authentication attempts from external host
+EVT-2032,2026-11-21 00:31:43,svc_backup,File Access,45.155.205.233,Medium,Accessed restricted credential vault and payroll database dump
+EVT-2030,2026-11-21 01:52:49,admin_temp,Login Failed,45.155.205.233,Critical,Repeated failed SSH/RDP authentication attempts from external host
+EVT-2043,2026-11-21 02:45:15,amit.kumar,USB Connected,192.168.1.22,High,Unregistered external USB mass storage device connected
+EVT-2000,2026-11-21 03:59:46,admin_temp,Archive Created,192.168.1.10,High,Large compressed archive created from finance_records directory
+EVT-1250,2026-11-21 09:45:06,rahul.singh,File Access,192.168.1.10,Low,Read access to shared department documents
+EVT-1218,2026-11-21 10:36:38,rohit.gupta,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-1107,2026-11-21 10:45:31,priya.verma,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1322,2026-11-21 10:46:46,rohit.gupta,Logout,10.0.0.25,Low,User initiated session sign-off
+EVT-1094,2026-11-21 12:54:28,rahul.singh,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-1071,2026-11-21 13:43:45,amit.kumar,Logout,10.0.0.25,Low,User initiated session sign-off
+EVT-1019,2026-11-21 14:36:21,amit.kumar,Login Success,192.168.1.10,Medium,Interactive workstation login via domain controller
+EVT-1420,2026-11-21 16:20:07,vikram.mehta,Login Failed,10.0.0.25,Medium,Single mistyped password attempt
+EVT-1221,2026-11-21 16:36:06,rahul.singh,Archive Created,192.168.1.35,Low,Routine project folder compressed to ZIP
+EVT-1064,2026-11-21 18:51:28,neha.kapoor,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1054,2026-11-22 08:11:10,neha.kapoor,File Access,192.168.1.10,Low,Read access to shared department documents
+EVT-1368,2026-11-22 08:12:34,amit.kumar,Login Failed,192.168.1.14,Low,Single mistyped password attempt
+EVT-1164,2026-11-22 08:26:35,rahul.singh,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1393,2026-11-22 08:42:43,ananya.sharma,Logout,10.0.0.25,Low,User initiated session sign-off
+EVT-1298,2026-11-22 08:48:49,neha.kapoor,Network Connection,10.0.0.12,Low,Outbound HTTPS connection to internal portal
+EVT-1046,2026-11-22 09:44:25,rahul.singh,File Access,10.0.0.41,Medium,Read access to shared department documents
+EVT-1068,2026-11-22 09:57:57,ananya.sharma,File Access,10.0.0.25,Low,Read access to shared department documents
+EVT-1315,2026-11-22 10:11:47,rahul.singh,Archive Created,10.0.0.25,Medium,Routine project folder compressed to ZIP
+EVT-1303,2026-11-22 10:33:06,rahul.singh,Login Success,10.0.0.41,Low,Interactive workstation login via domain controller
+EVT-1073,2026-11-22 12:55:46,ananya.sharma,Logout,10.0.0.12,Medium,User initiated session sign-off
+EVT-1269,2026-11-22 14:54:25,amit.kumar,Logout,192.168.1.22,Low,User initiated session sign-off
+EVT-1414,2026-11-22 17:09:26,rahul.singh,Network Connection,192.168.1.22,Low,Outbound HTTPS connection to internal portal
+EVT-1104,2026-11-22 17:24:22,rohit.gupta,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1373,2026-11-22 17:24:55,vikram.mehta,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1214,2026-11-22 17:57:36,vikram.mehta,Login Failed,192.168.1.35,Medium,Single mistyped password attempt
+EVT-1213,2026-11-22 18:31:23,priya.verma,Login Success,10.0.0.12,Low,Interactive workstation login via domain controller
+EVT-1294,2026-11-22 18:45:11,neha.kapoor,Logout,192.168.1.10,Low,User initiated session sign-off
+EVT-1442,2026-11-22 18:45:27,vikram.mehta,Logout,10.0.0.25,Medium,User initiated session sign-off
+EVT-1364,2026-11-22 18:55:29,amit.kumar,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1412,2026-11-22 18:59:15,neha.kapoor,Login Success,192.168.1.48,Low,Interactive workstation login via domain controller
+EVT-2034,2026-11-22 22:04:05,svc_backup,Login Success,45.155.205.233,Medium,Service account interactive login from unrecognized external IP
+EVT-2013,2026-11-22 22:04:11,svc_backup,Login Success,45.155.205.233,Medium,Service account interactive login from unrecognized external IP
+EVT-2036,2026-11-23 01:28:32,amit.kumar,USB Connected,192.168.1.35,High,Unregistered external USB mass storage device connected
+EVT-2008,2026-11-23 04:50:31,amit.kumar,USB Connected,192.168.1.10,High,Unregistered external USB mass storage device connected
+EVT-1385,2026-11-23 08:06:21,priya.verma,Login Success,10.0.0.12,Low,Interactive workstation login via domain controller
+EVT-1409,2026-11-23 08:21:26,amit.kumar,Login Success,192.168.1.48,Low,Interactive workstation login via domain controller
+EVT-1039,2026-11-23 09:22:35,neha.kapoor,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1005,2026-11-23 10:21:28,,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-1228,2026-11-23 11:19:47,rohit.gupta,Network Connection,10.0.0.25,Low,Outbound HTTPS connection to internal portal
+EVT-1159,2026-11-23 11:23:01,rohit.gupta,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1063,2026-11-23 11:26:22,ananya.sharma,Logout,10.0.0.12,Medium,User initiated session sign-off
+EVT-1186,2026-11-23 11:50:22,neha.kapoor,Network Connection,192.168.1.35,Medium,Outbound HTTPS connection to internal portal
+EVT-1130,2026-11-23 12:41:53,rohit.gupta,Login Success,10.0.0.12,Low,Interactive workstation login via domain controller
+EVT-1354,2026-11-23 14:05:46,rahul.singh,Network Connection,10.0.0.12,Low,Outbound HTTPS connection to internal portal
+EVT-1167,2026-11-23 14:16:45,neha.kapoor,Logout,10.0.0.41,Low,User initiated session sign-off
+EVT-1399,2026-11-23 16:08:17,priya.verma,Network Connection,192.168.1.22,Low,Outbound HTTPS connection to internal portal
+EVT-1128,2026-11-23 16:23:48,vikram.mehta,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-1047,2026-11-23 16:25:28,rohit.gupta,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1026,2026-11-24 09:17:55,amit.kumar,Logout,192.168.1.48,Low,User initiated session sign-off
+EVT-1161,2026-11-24 09:40:41,rahul.singh,File Access,192.168.1.14,Medium,Read access to shared department documents
+EVT-1091,2026-11-24 10:22:58,rohit.gupta,Network Connection,192.168.1.35,Low,Outbound HTTPS connection to internal portal
+EVT-1007,2026-11-24 10:27:07,rohit.gupta,Login Success,192.168.1.35,Low,Interactive workstation login via domain controller
+EVT-1348,2026-11-24 10:47:13,vikram.mehta,USB Connected,192.168.1.10,Medium,Authorized encrypted flash drive mounted
+EVT-1146,2026-11-24 11:02:03,neha.kapoor,Logout,192.168.1.10,Low,User initiated session sign-off
+EVT-1280,2026-11-24 12:59:03,ananya.sharma,Logout,10.0.0.41,Low,User initiated session sign-off
+EVT-1427,2026-11-24 13:55:18,rahul.singh,Network Connection,10.0.0.25,Medium,Outbound HTTPS connection to internal portal
+EVT-1144,2026-11-24 13:56:25,rahul.singh,USB Connected,192.168.1.10,Low,Authorized encrypted flash drive mounted
+EVT-1106,2026-11-24 15:08:42,neha.kapoor,File Access,192.168.1.35,Low,Read access to shared department documents
+EVT-1300,2026-11-24 15:55:57,rohit.gupta,Logout,192.168.1.22,Low,User initiated session sign-off
+EVT-1169,2026-11-24 17:39:23,ananya.sharma,Login Success,10.0.0.12,Medium,Interactive workstation login via domain controller
+EVT-1357,2026-11-24 17:41:19,amit.kumar,Network Connection,10.0.0.12,Low,Outbound HTTPS connection to internal portal
+EVT-1173,2026-11-24 17:41:51,amit.kumar,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1267,2026-11-24 17:51:11,amit.kumar,Network Connection,192.168.1.48,Low,Outbound HTTPS connection to internal portal
+EVT-1212,2026-11-24 18:34:36,neha.kapoor,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-2029,2026-11-25 02:08:44,priya.verma,USB Connected,192.168.1.10,High,Unregistered external USB mass storage device connected
+EVT-1208,2026-11-25 09:19:40,rahul.singh,File Access,10.0.0.12,Low,Read access to shared department documents
+EVT-1216,2026-11-25 10:24:54,amit.kumar,Network Connection,10.0.0.41,Medium,Outbound HTTPS connection to internal portal
+EVT-1010,2026-11-25 10:48:00,neha.kapoor,File Access,10.0.0.25,Low,Read access to shared department documents
+EVT-1029,2026-11-25 10:57:19,priya.verma,Logout,192.168.1.48,Low,User initiated session sign-off
+EVT-1352,2026-11-25 11:49:10,vikram.mehta,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1055,2026-11-25 12:49:19,amit.kumar,Network Connection,192.168.1.48,Medium,Outbound HTTPS connection to internal portal
+EVT-1100,2026-11-25 16:33:53,rahul.singh,File Access,10.0.0.41,Low,Read access to shared department documents
+EVT-1074,2026-11-25 16:38:16,neha.kapoor,Logout,192.168.1.22,Low,User initiated session sign-off
+EVT-1338,2026-11-25 16:57:54,neha.kapoor,File Access,192.168.1.14,Low,Read access to shared department documents
+EVT-1123,2026-11-25 16:58:44,rohit.gupta,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-1059,2026-11-25 17:14:58,vikram.mehta,Network Connection,10.0.0.25,Low,Outbound HTTPS connection to internal portal
+EVT-1340,2026-11-25 18:09:59,vikram.mehta,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1197,2026-11-25 18:40:20,priya.verma,Logout,192.168.1.10,Low,User initiated session sign-off
+EVT-1257,2026-11-25 18:43:23,neha.kapoor,Logout,192.168.1.22,Low,User initiated session sign-off
+EVT-1305,2026-11-26 09:45:21,neha.kapoor,Login Success,192.168.1.35,Low,Interactive workstation login via domain controller
+EVT-1140,2026-11-26 10:17:19,ananya.sharma,Network Connection,192.168.1.14,Low,Outbound HTTPS connection to internal portal
+EVT-1445,2026-11-26 10:28:42,rohit.gupta,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-1388,2026-11-26 10:34:27,ananya.sharma,Login Success,192.168.1.35,Low,Interactive workstation login via domain controller
+EVT-1323,2026-11-26 10:40:00,rohit.gupta,Archive Created,192.168.1.48,Low,Routine project folder compressed to ZIP
+EVT-1260,2026-11-26 10:46:33,neha.kapoor,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1015,2026-11-26 11:55:17,priya.verma,File Access,10.0.0.12,Low,Read access to shared department documents
+EVT-1262,2026-11-26 12:06:55,amit.kumar,Login Success,192.168.1.48,Low,Interactive workstation login via domain controller
+EVT-1061,2026-11-26 13:47:23,rohit.gupta,Logout,10.0.0.12,Low,User initiated session sign-off
+EVT-1152,2026-11-26 15:11:09,rohit.gupta,Login Success,192.168.1.10,Medium,Interactive workstation login via domain controller
+EVT-1245,2026-11-26 17:05:28,neha.kapoor,Login Failed,192.168.1.35,Low,Single mistyped password attempt
+EVT-1036,2026-11-26 17:13:53,rahul.singh,Logout,192.168.1.48,Low,User initiated session sign-off
+EVT-1196,2026-11-26 18:08:49,neha.kapoor,Logout,10.0.0.12,Low,User initiated session sign-off
+EVT-2010,2026-11-26 22:38:29,admin_temp,Network Connection,91.240.118.172,Critical,Unusual outbound data transfer on non-standard port 4444
+EVT-2017,2026-11-27 00:57:43,svc_backup,Network Connection,89.248.165.14,Critical,Unusual outbound data transfer on non-standard port 4444
+EVT-2019,2026-11-27 03:05:19,amit.kumar,Privilege Escalation,192.168.1.48,Critical,Unauthorized sudo/administrator group modification detected
+EVT-2007,2026-11-27 04:37:55,rohit.gupta,Archive Created,192.168.1.35,High,Large compressed archive created from finance_records directory
+EVT-2021,2026-11-27 04:59:49,rahul.singh,Archive Created,192.168.1.35,High,Large compressed archive created from finance_records directory
+EVT-1200,2026-11-27 08:23:27,neha.kapoor,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1247,2026-11-27 09:24:12,rahul.singh,Login Success,192.168.1.35,Low,Interactive workstation login via domain controller
+EVT-1383,2026-11-27 10:48:39,rahul.singh,File Access,10.0.0.12,Medium,Read access to shared department documents
+EVT-1137,2026-11-27 11:26:25,amit.kumar,File Access,10.0.0.41,Low,Read access to shared department documents
+EVT-1209,2026-11-27 11:48:11,ananya.sharma,Network Connection,10.0.0.25,Low,Outbound HTTPS connection to internal portal
+EVT-1114,2026-11-27 11:55:50,vikram.mehta,Network Connection,192.168.1.35,Medium,Outbound HTTPS connection to internal portal
+EVT-1384,2026-11-27 13:33:18,amit.kumar,Logout,192.168.1.35,Low,User initiated session sign-off
+EVT-1120,2026-11-27 13:59:45,rohit.gupta,File Access,10.0.0.41,Medium,Read access to shared department documents
+EVT-1206,2026-11-27 14:08:43,rohit.gupta,Login Failed,192.168.1.48,Low,Single mistyped password attempt
+EVT-1092,2026-11-27 14:26:08,ananya.sharma,Logout,10.0.0.41,Low,User initiated session sign-off
+EVT-1078,2026-11-27 15:07:07,priya.verma,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1147,2026-11-27 15:26:12,amit.kumar,Logout,192.168.1.22,Low,User initiated session sign-off
+EVT-1358,2026-11-27 16:12:18,neha.kapoor,File Access,192.168.1.14,Medium,Read access to shared department documents
+EVT-1270,2026-11-27 16:13:50,rahul.singh,Logout,192.168.1.22,Low,User initiated session sign-off
+EVT-1265,2026-11-27 17:59:22,neha.kapoor,Logout,192.168.1.48,Low,User initiated session sign-off
+EVT-2038,2026-11-27 23:24:09,rohit.gupta,Network Connection,89.248.165.14,Critical,Unusual outbound data transfer on non-standard port 4444
+EVT-1443,2026-11-28 08:53:06,rohit.gupta,Login Failed,10.0.0.41,Low,Single mistyped password attempt
+EVT-1408,2026-11-28 11:46:47,priya.verma,Login Failed,10.0.0.12,Medium,Single mistyped password attempt
+EVT-1296,2026-11-28 12:58:04,neha.kapoor,Login Success,192.168.1.48,Low,Interactive workstation login via domain controller
+EVT-1195,2026-11-28 14:04:27,amit.kumar,File Access,192.168.1.35,Low,Read access to shared department documents
+EVT-1380,2026-11-28 14:48:01,rahul.singh,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1210,2026-11-28 15:10:07,amit.kumar,Login Success,192.168.1.22,Low,Interactive workstation login via domain controller
+EVT-1042,2026-11-28 15:45:34,vikram.mehta,Network Connection,192.168.1.14,,Outbound HTTPS connection to internal portal
+EVT-1283,2026-11-28 16:18:32,vikram.mehta,Network Connection,192.168.1.48,Medium,Outbound HTTPS connection to internal portal
+EVT-1006,2026-11-28 16:21:58,vikram.mehta,Logout,192.168.1.22,Low,User initiated session sign-off
+EVT-1253,2026-11-28 16:55:10,neha.kapoor,Logout,10.0.0.41,Low,User initiated session sign-off
+EVT-1175,2026-11-28 17:37:23,rohit.gupta,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1049,2026-11-28 17:45:36,vikram.mehta,Logout,192.168.1.35,Low,User initiated session sign-off
+EVT-1320,2026-11-28 18:46:08,vikram.mehta,Network Connection,10.0.0.12,Low,Outbound HTTPS connection to internal portal
+EVT-1108,2026-11-28 18:57:33,ananya.sharma,Archive Created,10.0.0.25,Low,Routine project folder compressed to ZIP
+EVT-2039,2026-11-29 00:17:28,rahul.singh,File Access,89.248.165.14,Medium,Accessed restricted credential vault and payroll database dump
+EVT-1168,2026-11-29 08:02:47,vikram.mehta,Logout,192.168.1.48,Low,User initiated session sign-off
+EVT-1344,2026-11-29 08:27:13,amit.kumar,File Access,10.0.0.12,Low,Read access to shared department documents
+EVT-1222,2026-11-29 09:01:25,vikram.mehta,Login Failed,192.168.1.48,Medium,Single mistyped password attempt
+EVT-1075,2026-11-29 09:05:56,priya.verma,Logout,192.168.1.35,Low,User initiated session sign-off
+EVT-1438,2026-11-29 09:21:33,vikram.mehta,Login Success,10.0.0.12,Low,Interactive workstation login via domain controller
+EVT-1018,2026-11-29 09:29:41,priya.verma,Logout,,Low,User initiated session sign-off
+EVT-1279,2026-11-29 09:43:32,rahul.singh,File Access,10.0.0.41,Low,Read access to shared department documents
+EVT-1321,2026-11-29 11:20:57,priya.verma,Logout,192.168.1.22,Low,User initiated session sign-off
+EVT-1008,2026-11-29 12:09:49,rohit.gupta,Logout,10.0.0.12,Low,User initiated session sign-off
+EVT-1057,2026-11-29 12:16:02,rahul.singh,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1273,2026-11-29 13:55:12,priya.verma,Login Success,192.168.1.14,Low,Interactive workstation login via domain controller
+EVT-1392,2026-11-29 14:28:25,rohit.gupta,Login Success,192.168.1.48,Low,Interactive workstation login via domain controller
+EVT-1067,2026-11-29 14:38:05,rohit.gupta,Login Success,10.0.0.12,Medium,Interactive workstation login via domain controller
+EVT-1263,2026-11-29 15:54:33,rahul.singh,File Access,192.168.1.10,Low,Read access to shared department documents
+EVT-1396,2026-11-29 17:39:22,ananya.sharma,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1045,2026-11-29 18:29:01,rohit.gupta,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1142,2026-11-29 18:35:40,ananya.sharma,Login Failed,10.0.0.25,Medium,Single mistyped password attempt
+EVT-1014,2026-11-30 10:16:24,amit.kumar,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1337,2026-11-30 10:18:30,rohit.gupta,File Access,192.168.1.48,Low,Read access to shared department documents
+EVT-1362,2026-11-30 10:19:26,neha.kapoor,Login Success,10.0.0.12,Low,Interactive workstation login via domain controller
+EVT-1044,2026-11-30 11:07:29,priya.verma,USB Connected,10.0.0.12,Low,Authorized encrypted flash drive mounted
+EVT-1138,2026-11-30 11:20:53,vikram.mehta,Logout,192.168.1.14,Medium,User initiated session sign-off
+EVT-1351,2026-11-30 14:07:08,ananya.sharma,Login Failed,10.0.0.41,Medium,Single mistyped password attempt
+EVT-1016,2026-11-30 15:24:24,vikram.mehta,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1336,2026-11-30 16:02:49,ananya.sharma,Logout,10.0.0.12,Low,User initiated session sign-off
+EVT-1040,2026-11-30 16:19:58,priya.verma,Login Success,192.168.1.48,Low,Interactive workstation login via domain controller
+EVT-1051,2026-11-30 16:50:48,amit.kumar,Login Success,192.168.1.10,Low,Interactive workstation login via domain controller
+EVT-1069,2026-11-30 16:55:56,rahul.singh,File Access,192.168.1.22,Low,Read access to shared department documents
+EVT-1085,2026-11-30 16:57:14,vikram.mehta,Login Success,10.0.0.25,Low,Interactive workstation login via domain controller
+EVT-1086,2026-11-30 18:07:46,neha.kapoor,Network Connection,10.0.0.12,Low,Outbound HTTPS connection to internal portal
+EVT-1261,2026-11-30 18:10:35,rahul.singh,Login Success,10.0.0.12,Medium,Interactive workstation login via domain controller
+EVT-2004,2026-11-30 22:27:01,rahul.singh,File Access,91.240.118.172,Medium,Accessed restricted credential vault and payroll database dump
